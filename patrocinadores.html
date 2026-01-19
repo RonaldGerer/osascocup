@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Patrocinadores - Osasco Cup 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family: 'Quicksand', sans-serif; background:#fff; color:#111; line-height:1.7; }
+    
+    header { 
+      background:#fff; 
+      padding:20px 5%; 
+      text-align:center; 
+      box-shadow:0 2px 15px rgba(0,0,0,0.06); 
+    }
+    .logo { 
+      font-family: 'Playfair Display', serif; 
+      font-size:2.2rem; 
+      font-weight:700; 
+      color:#D4AF37; 
+    }
+    
+    section { 
+      padding:80px 5%; 
+      max-width:1400px; 
+      margin:0 auto; 
+      text-align:center; 
+    }
+    h1 { 
+      font-family: 'Playfair Display', serif; 
+      font-size:3.5rem; 
+      margin-bottom:40px; 
+      color:#000; 
+    }
+    p.intro {
+      font-size:1.4rem; 
+      color:#555; 
+      margin-bottom:60px;
+    }
+    
+    .patrocinadores-grid { 
+      display:grid; 
+      grid-template-columns:repeat(auto-fit, minmax(250px, 1fr)); 
+      gap:40px; 
+    }
+    .patrocinador-card { 
+      background:#fff; 
+      border-radius:18px; 
+      box-shadow:0 10px 30px rgba(212,175,55,0.15); 
+      padding:30px; 
+      transition:all 0.4s ease; 
+      text-align:center;
+    }
+    .patrocinador-card:hover { 
+      transform:translateY(-10px) scale(1.03); 
+      box-shadow:0 20px 50px rgba(212,175,55,0.3); 
+    }
+    .patrocinador-card img { 
+      max-width:180px; 
+      height:auto; 
+      margin-bottom:20px; 
+      border-radius:8px; 
+      transition:transform 0.4s ease;
+    }
+    .patrocinador-card:hover img {
+      transform:scale(1.08);
+    }
+    .patrocinador-card h3 { 
+      font-size:1.8rem; 
+      color:#D4AF37; 
+      margin-bottom:10px; 
+      font-weight:700;
+    }
+    .patrocinador-card p { 
+      color:#555; 
+      font-size:1.1rem; 
+    }
+    
+    footer {
+      background:#f8f8f8;
+      padding:30px;
+      text-align:center;
+      color:#555;
+      border-top:1px solid #eee;
+      margin-top:50px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">Osasco Cup</div>
+  </header>
+
+  <section>
+    <h1>Nossos Patrocinadores</h1>
+    <p class="intro">Graças a esses parceiros incríveis, a Osasco Cup é possível! Seja um patrocinador e apoie o futebol amador.</p>
+
+    <div class="patrocinadores-grid">
+      <!-- Exemplos de patrocinadores - substitua pelos logos reais -->
+      <div class="patrocinador-card">
+        <img src="https://via.placeholder.com/180x100?text=Logo+Patrocinador+1" alt="Patrocinador 1">
+        <h3>Empresa A</h3>
+        <p>Em Breve.</p>
+      </div>
+      <div class="patrocinador-card">
+        <img src="https://via.placeholder.com/180x100?text=Logo+Patrocinador+2" alt="Patrocinador 2">
+        <h3>Empresa B</h3>
+        <p>Em Breve.</p>
+      </div>
+      <div class="patrocinador-card">
+        <img src="https://via.placeholder.com/180x100?text=Logo+Patrocinador+3" alt="Patrocinador 3">
+        <h3>Empresa C</h3>
+        <p>Em Breve.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 Osasco Cup • Osasco - SP
+  </footer>
+
+</body>
+</html>
